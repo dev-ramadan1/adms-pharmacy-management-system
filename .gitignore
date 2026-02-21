@@ -1,0 +1,9 @@
+# important
+node_modules/
+dist/
+.htaccessww
+# misc
+.as.sql
+.db-hosting.sql
+HOSTING_QUICK_FIX.txt
+HOSTING_SETUP.md
